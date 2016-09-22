@@ -1,5 +1,3 @@
-VSCode LLDB Troubleshooting
-===========================
 VSCode-lldb depends on a working installation of LLDB on the system.
 Here's a set of quick checks you can use to diagnose it.
 
