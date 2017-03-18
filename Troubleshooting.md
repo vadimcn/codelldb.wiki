@@ -40,20 +40,21 @@ Process 16968 exited with status = 255 (0x000000ff)
 ## Let's look at the debug log
 Okay, your LLDB seems to be working.  Let's see if vscode-lldb log output brings any clues:
 
-- Modify your `launch.json` file by inserting this line `"debugServer": 4711,` near the top:
+- Add this line to your launch configuration: `"debugServer": 4711,`
 ```json
 {
-    "version": "0.2.0",
+    "name": "Launch",
+    "type": "lldb",
     "debugServer": 4711,
-    "configurations": [
-
+    ...
+}
 ```
 - Launch vscode-lldb in "Debug Server" mode using the `LLDB: Launch Debug Server` command in
   VSCode command line (accessed via `F1` shortcut).
 - This will open integrated VSCode terminal, in which you should see output similar to this:
 ```
-~/.vscode/extensions/vscode-lldb$ lldb -b -O "script import adapter; adapter.run_tcp_server()"
-(lldb) script import adapter; adapter.run_tcp_server()
+~/.vscode/extensions/vscode-lldb$ lldb -b -O "script import adapter; adapter.main.run_tcp_server()"
+(lldb) script import adapter; adapter.main.run_tcp_server()
 [09:38:44 main] Server mode on port 4711 (Ctrl-C to stop)
 ```
 - Start debugging your applicaiotn (`F5`). Observe debug output in the integrated terminal:
