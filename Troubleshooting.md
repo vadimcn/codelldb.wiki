@@ -41,7 +41,7 @@ Process 16968 exited with status = 255 (0x000000ff)
 Okay, your LLDB seems to be working.  Let's see if vscode-lldb log output brings any clues:
 
 - Add this line to your launch configuration: `"debugServer": 4711,`
-```json
+```javascript
 {
     "name": "Launch",
     "type": "lldb",
