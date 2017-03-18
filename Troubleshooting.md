@@ -24,12 +24,12 @@ Process 16968 exited with status = 255 (0x000000ff)
 
 ## Is LLDB Python scripting working?
 - Launch LLDB.
-- Type `script import lldb`.
+- Type `script import sys, lldb`.
 - Type `script sys.version`.
 - Type `script lldb.debugger.GetVersionString()`.
 - Your output should look like this:
 ```
-(lldb) script import lldb,sys
+(lldb) script import sys, lldb
 (lldb) script sys.version
 '2.7.10 (default, Oct 23 2015, 19:19:21) \n[GCC 4.2.1 Compatible Apple LLVM 7.0.0 (clang-700.0.59.5)]'
 (lldb) script lldb.debugger.GetVersionString()
