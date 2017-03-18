@@ -46,7 +46,7 @@ Okay, your LLDB seems to be working.  Let's see if vscode-lldb log output brings
     "name": "Launch",
     "type": "lldb",
     "debugServer": 4711,
-    ...
+    // and so on...
 }
 ```
 - Launch vscode-lldb in "Debug Server" mode using the `LLDB: Launch Debug Server` command in
