@@ -99,6 +99,7 @@ Set a conditional breakpoint on line 7 of mandelbrot.cpp using this expression f
 ```
 /py debugvis.plot_image($image, $xdim, $ydim) if $y % 50 == 0 else False
 ```
+![Setting conditional breakpoint.](images/cond-breakpoint.gif)
 
 Hit `F5`.
 ...and again... 
