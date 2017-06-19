@@ -119,7 +119,7 @@ UnboundLocalError: local variable 'foo' referenced before assignment
 
 ## Filing bugs
 Swell! So you've found a bug. Now please go and open an issue in the
-[GitHib tracker](https://github.com/vadimcn/vscode-lldb/issues).
+[GitHub tracker](https://github.com/vadimcn/vscode-lldb/issues).
 
 Please note that errors in steps other than the last one are probably due to problems
 with your LLDB installation and not because of vscode-lldb bugs.
