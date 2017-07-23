@@ -1,5 +1,6 @@
 These instructions are largely obsolete, because CodeLLDB will now automatically perform LLDB diagnostics the first time you start debugging.  Errors and other diagnostic information will be displayed in the Output: LLDB panel.
 You can also run diagnostics manually using "LLDB: Run diagnostics" command.
+
 ---
 
 VSCode-lldb depends on a working installation of LLDB on the system.
