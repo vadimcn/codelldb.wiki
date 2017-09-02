@@ -13,6 +13,6 @@ configure LLDB executable name via [Workspace Configuration](MANUAL.md#workspace
 - [Download](https://github.com/vadimcn/llvm/releases/tag/r308926) and install LLVM for Windows. Note: 64-bit LLVM is **not recommended**, because the 64-bit LLDB has serious bugs.
 - [Download](https://www.python.org/downloads/windows/) and install Python 3.5.x. If you've
 installed the 64-bit LLVM (**not recommended**), you will need a 64-bit Python as well.
-- Make sure that both LLDB and Python install directories are on PATH.
+- Make sure that both LLDB and Python install directories are on your PATH.
 
 At the moment, LLDB works pretty well with DWARF debug info used by GNU toolchains, however support of Microsoft PDB format is rather poor (source locations only).  This will hopefully improve with time.
