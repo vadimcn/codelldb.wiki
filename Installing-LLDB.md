@@ -10,12 +10,9 @@ configure LLDB executable name via [Workspace Configuration](MANUAL.md#workspace
 - Install XCode Command Line Tools by running `xcode-select --install`
 
 ## Windows
-- [Download](https://github.com/vadimcn/llvm/releases/tag/r308926) and install LLVM for Windows.
+- [Download](https://github.com/vadimcn/llvm/releases/tag/r308926) and install LLVM for Windows. Note: 64-bit LLVM is **not recommended**, because the 64-bit LLDB has serious bugs.
 - [Download](https://www.python.org/downloads/windows/) and install Python 3.5.x. If you've
-installed a 64-bit LLVM (not recommended), you will need a 64-bit Python as well.
-- Make sure that both LLDB and Python install directories are on the PATH.
+installed the 64-bit LLVM (**not recommended**), you will need a 64-bit Python as well.
+- Make sure that both LLDB and Python install directories are on PATH.
 
-At the moment, LLDB's support of Microsoft PDB debug info format is rather poor.  Also,
-64-bit Windows LLDB is known to be buggy.<br>
-This means that in practice it's only useful for debugging 32-bit binaries produced by GNU
-toolchains.  This situation will hopefully improve with time.
+At the moment, LLDB works pretty well with DWARF debug info used by GNU toolchains, however support of Microsoft PDB format is rather poor (source locations only).  This will hopefully improve with time.
