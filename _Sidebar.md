@@ -1,4 +1,4 @@
-* [Installation](Installing-LLDB)
-  * Linux
-  * MacOS
-  * Windows
+* Installation
+  * [Linux](Install-Linux)
+  * [MacOS](Install-MacOS)
+  * [Windows](Install-Windows)
