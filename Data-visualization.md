@@ -57,6 +57,7 @@ import debugger
 import base64
 import numpy as np
 import matplotlib
+matplotlib.use('agg')
 import matplotlib.pyplot as plt
 
 # Use this function as a replacement for Matplotlib's show()
