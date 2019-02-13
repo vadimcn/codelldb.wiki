@@ -60,14 +60,12 @@ import matplotlib
 matplotlib.use('agg')
 import matplotlib.pyplot as plt
 
-# Use this function as a replacement for Matplotlib's show()
 def show():
     image_bytes = io.BytesIO()
     plt.savefig(image_bytes, format='png', bbox_inches='tight')
-    document = '<html><img src="data:data:image/png;base64,%s"></html>' % base64.b64encode(image_bytes.getvalue())
-    debugger.display_html('debugger:/plot', title='Pretty Plot', position=2, content={'debugger:/plot': document})
+    document = '<html><img src="data:image/png;base64,%s"></html>' % base64.b64encode(image_bytes.getvalue()).decode('utf-8')
+    debugger.display_html(document, position=2)
 
-# First parameter is an array, or a pointer to an array, of (xdim * ydim) elements
 def plot_image(image, xdim, ydim, cmap='nipy_spectral_r'):
     image = debugger.unwrap(image)
     if image.TypeIsPointerType():
