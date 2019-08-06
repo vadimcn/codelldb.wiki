@@ -2,7 +2,7 @@ CodeLLDB bundles platform-specific libraries that it depends upon, with the exce
 
 ## Linux
 ```sh
-apt-update
+apt-get update
 apt-get install libpython2.7 libxml2
 ```
 
