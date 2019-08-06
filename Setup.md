@@ -1,7 +1,10 @@
-CodeLLDB bundles platform-specific libraries that it depends upon, with the exception of Python.  On Linux and MacOS it needs Python 2.7, on Windows - Python 3.5.
+CodeLLDB bundles platform-specific libraries that it depends upon, with the exception of Python (and libXML2 on Linux).
 
 ## Linux
-`apt-get install python2.7`
+```sh
+apt-update
+apt-get install libpython2.7 libxml2
+```
 
 ## MacOS
 MacOS comes with Python pre-installed, so no action should be necessary.
