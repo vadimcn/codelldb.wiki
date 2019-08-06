@@ -3,3 +3,4 @@
   * [MacOS](Installing-on-MacOS)
   * [Windows](Installing-on-Windows)
 * [Data Visualization](Data-visualization)
+* [Troubleshooting](Troubleshooting)
