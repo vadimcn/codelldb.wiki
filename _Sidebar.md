@@ -1,3 +1,3 @@
 * [Setup](Setup)
-* [Data Visualization](Data-visualization)
 * [Troubleshooting](Troubleshooting)
+* [Data Visualization](Data-visualization)
