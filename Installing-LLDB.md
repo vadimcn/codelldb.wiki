@@ -1,1 +1,1 @@
-Please see [Setup](Setup) page.
+Please see the [Setup](Setup) page.
