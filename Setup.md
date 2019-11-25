@@ -4,6 +4,7 @@ CodeLLDB bundles platform-specific libraries that it depends upon, with the exce
 
 `apt-get install libpython3.6` (or whatever other version you prefer)
 
+Please bear in mind that installing python3.x package does not necessarily install libpython3.x, you need to request that explicitly.
 
 ## MacOS
 MacOS 10.15 Catalina includes Python 3.  On older versions you will need to install one via [Homebrew](https://brew.sh/) or other package manager.   
