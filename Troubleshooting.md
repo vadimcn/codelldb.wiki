@@ -23,3 +23,17 @@ It is, however, still possible to debug Swift programs using CodeLLDB by directi
 - Open VSCode commands palette and search for "LLDB: Use Alternate Backend..." command.
 - At the prompt, enter executable name of the LLDB instance you want to use.  On MacOS, you should use the default system instance (i.e. just `lldb`).  On Linux, look for `lldb` in `<swift install  root>/usr/bin` directory.
 - If all goes well, CodeLLDB should report that it has located the library it needs and ask for your confirmation, after which it will add `lldb.library` configuration setting in the current workspace.
+
+### Electron applications fail to launch under the debugger.
+...with an error similar to this:
+```
+const rc = app.rc = require('../rc')      
+TypeError: Cannot set property 'rc' of undefined
+```
+Electron applications typically consist of several cooperating processes, some of which have specific roles, as configured by environment variables set the main process.  Since VSCode is an Electron application itself, its children, including the debugger and the debuggee will inherit these variables as well, which may cause them to function incorrectly.  The solution is to reset all `ELECTRON_...` variables in the launch configuration: 
+```
+"env": { 
+    "ELECTRON_RUN_AS_NODE": "",
+    "ELECTRON_NO_ATTACH_CONSOLE": "",
+}
+```
