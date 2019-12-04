@@ -15,3 +15,11 @@ This is a non-fatal error which indicates that CodeLLDB could not initialize the
 This usually means that the debugger cannot locate debugging symbols for your program.  Here's a few things to check:
 
 - Check whether you are compiling with debug symbols. Most C++ compilers, as well as the Rust compiler, use `-g` flag to enable emission of debug info.  When using a build system, such as CMake or Cargo, make sure you've selected a debug build type.  You can check whether your binary has debug symbols by following [these instructions](https://github.com/vadimcn/vscode-lldb/wiki/How-can-I-tell-if-a-binary-was-compiled-with-debug-symbols%3F).
+
+### When debugging Swift binaries, local variables are shown as containing garbage or not shown at all.
+
+The default LLDB backend bundled with CodeLLDB supports C, C++ and Rust (as well as other languages whose debug info is compatible with C++), but now Swift.  It appears that Swift has diverged far enough from C++ that LLDB cannot interpret its debug info without a special Swift plugin anymore.   
+It is, however, still possible to debug Swift programs using CodeLLDB by directing it to use an alternate backend, namely, the one provided with Swift toolchain:
+- Open VSCode's commands palette and search for "LLDB: Use Alternate Backend..." command.
+- At the prompt, enter executable name of the LLDB instance you want to use.  On MacOS, you should use the default system instance, or just `lldb`.  On Linux, look for `lldb` in `swift-<version>/usr/bin` directory.
+- If all goes well, CodeLLDB should report that it has located the library it needs and ask for your confirmation.   By default, this setting will affect only the current workspace.
