@@ -41,7 +41,7 @@ Electron applications typically consist of several cooperating processes, some o
 ```
 
 ### Debugging fails to start with this error message: `process launch failed: 'A' packet returned an error: 8`.
-This is the catch-all message for LLDB's failure to create a debuggee process.  Some common reasons include:
+This is the catch-all message for LLDB's failure to create the debuggee process.  Some common reasons include:
 * Current working directory ("cwd") having been set to non-existent or inaccessible path.
 * Debugging inside an unprivileged Docker container with disabled [ASLR](https://en.wikipedia.org/wiki/Address_space_layout_randomization).  While disabling ASLR is generally desirable during debugging (because it may cause non-determinism of program execution), doing so may be disallowed by the default container security profile.  Possible solutions:
   - Relax container security profile by starting it with `--security-opt seccomp=unconfined` option.
