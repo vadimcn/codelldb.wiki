@@ -4,7 +4,7 @@ Usually, you'll be able to find more details about CodeLLDB errors in its log, w
 
 ### Debugger does not start, `/lib64/libc.so.6: version 'GLIBC_2.18' not found` message can be seen in the log
 
-This may happen if you are running a Linux distro, which has an glibc older than 2.18.  Currently the only workaround seems to be upgrading the glibc library.  This [guide](https://code.visualstudio.com/docs/remote/linux#_updating-glibc-and-libstdc-on-rhel-centos-6) might be helpful in this task, but please note that you'll need to modify steps to install glibc 2.18, not 2.17.
+This may happen if you are running a Linux distro, which has an glibc older than 2.18.  Currently the only workaround seems to be upgrading the glibc library.
 
 Alternatively, you may install LLDB using you distro's package manager, then tell CodeLLDB to use it as a backend as [described here](https://github.com/vadimcn/vscode-lldb/blob/master/MANUAL.md#alternate-lldb-backends).  Of course, this LLDB will likely be old and won't have any Rust support.
 
