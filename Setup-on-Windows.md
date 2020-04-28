@@ -1,3 +1,7 @@
+[[Python](#python)] [[WSL](#windows-subsystem-for-linux)]
+
+# Python
+Python 3 is a required per-requisite for CodeLLDB on Windows.  There are multiple ways of installing Python on Windows, and unfortunately not all of them will work:
 
 ## Known to work
 #### Python.org distributions (recommended)
@@ -12,8 +16,12 @@ Anaconda distribution will work with CodeLLDB as long as the `PYTHONHOME` enviro
 
 
 ## Will not work
+#### Windows Store Python
+Windows Store Python get installed in a restricted sandbox and cannot be used by external software.
+
 #### MSys/MinGW python
 MSys Python does not provide the requisite python3.dll library.
 
-#### Windows Store Python
-Windows Store Python get installed in a restricted sandbox and cannot be used by external software.
+---- 
+# Windows Subsystem for Linux
+In order to debug WSL applications use [VSCode Remote - WSL extension ](https://code.visualstudio.com/docs/remote/wsl).  WSL1 used to have compatibility [issues](https://github.com/microsoft/WSL/issues/2028) with LLDB (possibly still does).  WSL2 works fine.
