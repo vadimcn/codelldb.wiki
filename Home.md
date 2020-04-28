@@ -1,1 +1,3 @@
-Welcome to the vscode-lldb wiki!
+* [Setup](Setup)
+* [Troubleshooting](Troubleshooting)
+* [Data Visualization](Data-visualization)
