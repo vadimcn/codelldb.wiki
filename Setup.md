@@ -10,5 +10,4 @@ Please bear in mind that installing python3.x package does not necessarily insta
 MacOS 10.15 Catalina includes Python 3.  On older versions you will need to install one via [Homebrew](https://brew.sh/) or other package manager.   
 
 ## Windows
-[Download](https://www.python.org/downloads/windows/) and install a **64-bit** version of Python 3.  
-Please note that due to a bug, Python 3.8.0 is not compatible with CodeLLDB.
+Please refer to the [Windows setup page](../Setup-on-Windows).
