@@ -10,4 +10,4 @@ Please bear in mind that installing python3.x package does not necessarily insta
 MacOS 10.15 Catalina includes Python 3.  On older versions you will need to install one via [Homebrew](https://brew.sh/) or other package manager.   
 
 ## Windows
-Please refer to the [Windows setup page](../Setup-on-Windows).
+Please refer to the [Windows setup page](Setup-on-Windows).
