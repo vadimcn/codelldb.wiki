@@ -1,4 +1,6 @@
-CodeLLDB bundles platform-specific libraries that it depends upon, with the exception of libpython3.
+CodeLLDB bundles platform-specific libraries that it depends upon, with the exception of libpython3 shared library.  The supported Python versions are 3.5 or later.  Please see below for OS-specific instructions.
+
+If you are certain that you've installed a supported version of Python, but CodeLLDB still cannot find the libpython library, you can provide its path manually, via `lldb.libpython` configuration setting.
 
 ## Linux
 
