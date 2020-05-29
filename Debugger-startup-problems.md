@@ -15,4 +15,4 @@ This is the catch-all message for LLDB's failure to create the debuggee process.
 
 
 ### Error message: `CodeLLDB requires Python 3.5 or later (64-bit), but looks like it is not installed on this machine.`
-Please see [Windows Setup page](Setup-on-Windows).
+Please see [Setup on Windows](Setup-on-Windows).
