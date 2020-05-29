@@ -12,3 +12,7 @@ This is the catch-all message for LLDB's failure to create the debuggee process.
 * Debugging inside an unprivileged Docker container with disabled [ASLR](https://en.wikipedia.org/wiki/Address_space_layout_randomization).  While disabling ASLR is generally desirable during debugging (because it may cause non-determinism of program execution), doing so may be disallowed by the default container security profile.  Possible solutions:
   - Relax container security profile by starting it with `--security-opt seccomp=unconfined` option.
   - Turn off ASLR disabling by adding `"initCommands": ["set set target.disable-aslr false"]` to your launch configuration.
+
+
+### Error message: `CodeLLDB requires Python 3.5 or later (64-bit), but looks like it is not installed on this machine.`
+Please see [Windows Setup page](Setup-on-Windows).
