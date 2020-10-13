@@ -11,7 +11,7 @@ $ readelf -S <binary> | grep .debug
   [35] .debug_str        PROGBITS         0000000000000000  00048e3b
 ```
 
-## macOS
+## Mac
 ```sh
 dsymutil -s <binary> | grep N_OSO
 ```
