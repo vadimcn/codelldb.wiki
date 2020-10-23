@@ -1,2 +1,5 @@
-- [Debugger startup problems](Debugger-startup-problems) - if you cannot start debugging at all.  
-- [Debugging problems](Debugging-problems) - for problems that occur during a debugging session.
+- Check if your issue is already covered here:
+  - [Debugger startup problems](Debugger-startup-problems) - if you cannot start debugging at all.  
+  - [Debugging problems](Debugging-problems) - for problems that occur during a debugging session.
+- Ask on [codelldb-users](https://groups.google.com/g/codelldb-users) mailing list.
+- [File a bug](https://github.com/vadimcn/vscode-lldb/issues/new/choose) (but please see [bug reporting guidelines](https://github.com/vadimcn/vscode-lldb/wiki/Reporting-Bugs) first).
