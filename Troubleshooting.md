@@ -1,2 +1,2 @@
 - [Debugger startup problems](Debugger-startup-problems) - if you cannot start debugging at all.  
-- [Debugging problems](Debugging-problems) - for problems that occur during debugging session.
+- [Debugging problems](Debugging-problems) - for problems that occur during a debugging session.
