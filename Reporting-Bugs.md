@@ -7,3 +7,11 @@ A notable exception to this is anything related to Rust support, as it is added 
   2. Reproduce the problem,
   3. Paste output from VSCode's Output/LLDB panel into the bug report.
 - Before hitting [Submit], please ask yourself whether you'd be able to reproduce the problem given the information you are about to submit.  If not, the report likely won't be actionable without more details, so why not add them now?
+
+
+#### LLDB Reproducers
+Newer versions of LLDB have "[Reproducers](https://lldb.llvm.org/design/reproducers.html)" facility that can automatically collect the relevant files and other information needed to reproduce a debugger problem.  Here's to enable this in CodeLLDB:
+- Add `"lldb.adapterEnv": { "LLDB_CAPTURE_REPRODUCER": "1" }` to your workspace configuration.
+- Add `"initCommands": ["script lldb.SBReproducer.SetAutoGenerate(True)", "reproducer status"]` to your launch configuration.
+
+After having reproduced the problem, please find in VSCode's debug console the name of the directory where the reproducer was generated (e.g."/tmp/reproducer-7e9c34"), compress its contents and attach to the bug report.
