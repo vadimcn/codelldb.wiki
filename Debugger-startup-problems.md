@@ -20,19 +20,14 @@ This is the catch-all message for LLDB's failure to create the debuggee process.
   - Turn off ASLR disabling by adding `"initCommands": ["set set target.disable-aslr false"]` to your launch configuration.
 
 ### NixOS
-**Symptom:** Debugging fails to start with an error message: `Could not start debugging because executable "<HOME>/.vscode/extensions/vadimcn.vscode-lldb-1.6.1/adapter/codelldb" was not found.`
+**Symptom:** Debugging fails to start with an error message: `Could not start debugging because executable "/.../extensions/vadimcn.vscode-lldb-1.6.1/adapter/codelldb" was not found.`
 
 This happens because in the standard configuration NixOS does not provide Linux dynamic loader at `/lib64/ld-linux-x86-64.so.2`.  [This Wiki page](https://nixos.wiki/wiki/Packaging/Binaries) talks about this in more detail.  
 TL;DR: this worked for me:
 ```
-$ patchelf --set-interpreter $INTERPRETER $HOME/.vscode/extensions/vadimcn.vscode-lldb-1.6.1/adapter/codelldb
-$ patchelf --set-interpreter $INTERPRETER $HOME/.vscode/extensions/vadimcn.vscode-lldb-1.6.1/lldb/bin/lldb
-$ patchelf --set-interpreter $INTERPRETER $HOME/.vscode/extensions/vadimcn.vscode-lldb-1.6.1/lldb/bin/lldb-server
+$ patchelf --set-interpreter $INTERPRETER $VSCODE/extensions/vadimcn.vscode-lldb-1.6.1/adapter/codelldb
+$ patchelf --set-interpreter $INTERPRETER $VSCODE/extensions/vadimcn.vscode-lldb-1.6.1/lldb/bin/lldb
+$ patchelf --set-interpreter $INTERPRETER $VSCODE/extensions/vadimcn.vscode-lldb-1.6.1/lldb/bin/lldb-server
 ```
-where INTERPRETER was be found via
-```
-$ ls /nix/store/*glibc*/lib64/ld-linux-x86-64.so.2
-/nix/store/1yvpgm763b3hvg8q4fzpzmflr5674x4j-glibc-2.32-10/lib64/ld-linux-x86-64.so.2
-/nix/store/xg6ilb9g9zhi2zg1dpi4zcp288rhnvns-glibc-2.30/lib64/ld-linux-x86-64.so.2
-```
-(pick one)
+where VSCODE is the location of VSCode data directory (e.g. `/home/user/.vscode` or `/home/user/.vscode-server` - if using remoting),  
+and INTERPRETER is the path of ELF interpreter (which can be found via e.g. `ls /nix/store/*glibc*/lib64/ld-linux-x86-64.so.2`).
