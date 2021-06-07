@@ -1,4 +1,4 @@
-### Breakpoints not working
+### Breakpoints not getting hit
 **Symptom:** Debugger does not stop on breakpoints / breakpoints are grayed-out.
 
 This usually means that the debugger cannot locate debugging symbols for your program.  Here are a few things to check:
