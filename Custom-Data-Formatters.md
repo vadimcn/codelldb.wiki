@@ -1,6 +1,6 @@
 So, you want to create custom data formatters for your favorite library or a programming language?
 
-Here's how I would recommend going about it:
+Here's how I recommend going about it:
 
 - Familiarize yourself with the [options LLDB provides](https://lldb.llvm.org/use/variable.html).
 - Decide what level of customization your data types require.  For many types, declarative [type summary strings](https://lldb.llvm.org/use/variable.html#type-summary) and [type filters](https://lldb.llvm.org/use/variable.html#filters) are quite adequate.   
