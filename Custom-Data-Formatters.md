@@ -29,4 +29,4 @@ Here's how I recommend going about it:
       - [SBTypeSummary](https://lldb.llvm.org/python_api/lldb.SBTypeSummary.html), which wraps functions implementing type summaries,
       - [SBTypeSynthetic](https://lldb.llvm.org/python_api/lldb.SBTypeSummary.html), same for type synthetics.
     - [Examples of type summaries](https://github.com/llvm/llvm-project/tree/main/lldb/examples/summaries).
-    - [Examples of type synthetics](https://github.com/llvm/llvm-project/tree/main/lldb/examples/synthetic),.
+    - [Examples of type synthetics](https://github.com/llvm/llvm-project/tree/main/lldb/examples/synthetic).
