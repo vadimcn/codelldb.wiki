@@ -1,4 +1,4 @@
-This example uses the [Matplotlib library](https://matplotlib.org/) for plotting data, so please make sure it's installed (`pip install matplotlib`).  Of course, you may use any other plotting framework, as long as it can produce something that can be displayed by an HTML renderer.
+This example uses the [Matplotlib library](https://matplotlib.org/) for plotting, so please make sure you have it installed (`pip install --user matplotlib` after opening a terminal via **LLDB: Command Prompt** command in VSCode).  Of course, you may use any other plotting framework, as long as it can produce output that can be displayed by an HTML renderer.
 
 Here's a program that generates an image of the [Mandelbrot set](https://en.wikipedia.org/wiki/Mandelbrot_set) then prints it to the stdout:
 ```c++
