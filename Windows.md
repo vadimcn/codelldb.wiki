@@ -1,7 +1,5 @@
-On Windows, there are two debug info formats in use: [Microsoft PDB](https://github.com/microsoft/microsoft-pdb) and [DWARF](http://dwarfstd.org/).  The former is primarily used by Microsoft toolchains, the latter - by toolchains originating in the Unix world: GCC, LLVM and others.  (Though, these days the LLVM framework also supports emitting PDB debug info, and so do many LLVM-based compilers such as clang and rustc.)
+On Windows, there are two debug information formats in common use: the [Microsoft PDB](https://github.com/microsoft/microsoft-pdb) ("msvc" ABI), used primarily by used by Microsoft toolchains, and [DWARF](http://dwarfstd.org/) ("gnu" ABI), originating from Unix toolchains (GCC, LLVM, etc).<br>
+LLDB supports both of these formats, however, being a relatively recent addition, PDB support is still somewhat buggy and you may experience problems with it, up to and including debugger crashes.  For this reason, when there is a choice, using gnu ABI compilation targets is recommended.
 
-LLDB does support PDB format as well, however, being a relatively recent addition, this code is still buggy, so you may experience problems with it, including debugger crashing.
+Rust users should also be aware that until version 1.54, PDB support in rustc was lacking (most notably around features related to enums). If you must use the "msvc" ABI, be sure you have a recent version of the compiler.
 
-Rust users should also be aware that some of the language features cannot be encoded in PDB (most notably Rust enums).  
-
-For these reasons, if you want a smooth debugging experience with CodeLLDB on Windows, I recommend sticking with `*-pc-windows-gnu` build targets, for which compilers emit DWARF debug info.
