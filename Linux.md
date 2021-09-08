@@ -1,0 +1,1 @@
+CodeLLDB generally runs on any Linux distro that has at glibc 2.18 or later (e.g. Debian 8, Ubuntu 14.04, Centos 8) for x86_64, aarch64 or armhf architectures.
