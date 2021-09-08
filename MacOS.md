@@ -1,0 +1,1 @@
+CodeLLDB supports MacOS X 10.10+ for x86_64 and 11.0+ for arm64 architecture.
