@@ -6,5 +6,5 @@ If this proves unenlightening, add `"lldb.verboseLogging": true` into user/works
   - [Breakpoints are not getting hit](Breakpoints-are-not-getting-hit).
   - [Debugging problems](Debugging-problems) - other problems that occur during a debugging session.
   - [Notes on Windows support](https://github.com/vadimcn/vscode-lldb/wiki/Windows).
-- Ask a question in [Discussions](https://github.com/vadimcn/vscode-lldb/discussions).
-- If you think the problem lies in CodeLLDB itself, [file a bug](https://github.com/vadimcn/vscode-lldb/wiki/Reporting-Bugs).
+- See if it's already answered in [Discussions](https://github.com/vadimcn/vscode-lldb/discussions).
+- If you think the problem lies in CodeLLDB itself, please [file a bug](https://github.com/vadimcn/vscode-lldb/wiki/Reporting-Bugs).
