@@ -12,4 +12,4 @@ This usually means one of the two things:
 
   In this case, you should still be able to set [function breakpoints](https://code.visualstudio.com/docs/editor/debugging#_function-breakpoints), which may help in diagnosing the problem: use commands such as `source info` or `breakpoint list --verbose` once stopped.  Use the `debug_info` command to dump source paths of all compilation units in currently loaded modules.
 
-See also: [LLDB troubleshooting](https://lldb.llvm.org/use/troubleshooting.html).
+See also: [LLDB troubleshooting](https://lldb.llvm.org/use/troubleshooting.html)
