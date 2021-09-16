@@ -5,5 +5,5 @@ If this proves unenlightening, add `"lldb.verboseLogging": true` into user/works
   - [Debugger startup problems](Debugger-startup-problems) - if you cannot start debugging at all.
   - [Debugging problems](Debugging-problems) - for problems that occur during a debugging session.
   - [Notes on Windows support](https://github.com/vadimcn/vscode-lldb/wiki/Windows).
-- Ask on [codelldb-users](https://groups.google.com/g/codelldb-users) mailing list.
-- [File a bug](https://github.com/vadimcn/vscode-lldb/issues/new/choose) (but please see [bug reporting guidelines](https://github.com/vadimcn/vscode-lldb/wiki/Reporting-Bugs) first).
+- Ask a question in [Discussions](https://github.com/vadimcn/vscode-lldb/discussions).
+- If you think the problem lies in CodeLLDB itself, [file a bug](https://github.com/vadimcn/vscode-lldb/wiki/Reporting-Bugs).
