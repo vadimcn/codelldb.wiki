@@ -7,4 +7,4 @@ A notable exception to this is anything related to Rust support, as it is added 
 - If possible, try to create a "minimal example" of code that reproduces your problem.  It's always easier to diagnose problems when I can observe them live.
 - Before hitting [Submit], please ask yourself whether you'd be able to reproduce the problem given the information you are about to submit.  If not, the report likely won't be actionable without more details, so why not add them now?
 
-
+[Create a new bug report](https://github.com/vadimcn/vscode-lldb/issues/new?template=bug_report.md)
