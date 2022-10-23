@@ -1,10 +1,11 @@
-LLDB has internal logging facility, which may help in diagnosing many debugging-related problems, which is controlled via `log` command:  
-`log enable <channel> <category1> [<categry2> ...]`.
-
+LLDB has an internal logging facility, which may help in diagnosing many debugging-related problems.  It is controlled via the `log` command:  
+`log enable <channel> <category1> [<categry2> ...]`.   
 For example, if you are having trouble with remote debugging, you might put the following line into your launch configuration:<br>
-`"initCommands": ["log enable gdb-remote default"],`
+`"initCommands": ["log enable gdb-remote default"],`.  Log output will appear in the Debug Console.
 
-As of this writing, LLDB supported the following channels and categories (for an up-to-date list use `log list`):
+#### Reference
+
+As of this writing, LLDB supports the following logging channels and categories:
 ```
 Logging categories for 'posix':
   all - all available logging categories
@@ -74,3 +75,4 @@ Logging categories for 'lldb':
   watch - log watchpoint related activities
   on-demand - log symbol on-demand related activities
 ```
+ For an up-to-date list use `log list`.
