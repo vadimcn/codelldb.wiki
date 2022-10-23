@@ -1,4 +1,4 @@
-LLDB has an internal logging facility, which may help in diagnosing many debugging-related problems.  It is controlled via the `log` command:
+LLDB has an internal logging facility, which may help in diagnosing many debugging-related problems.  It is controlled via the "log" command:
 `log enable <channel> <category1> [<categry2> ...]`.   
 For example, if you are having trouble with remote debugging, you might put the following line into your launch configuration:<br>
 `"initCommands": ["log enable gdb-remote default"],`.  Log output will appear in the Debug Console.
