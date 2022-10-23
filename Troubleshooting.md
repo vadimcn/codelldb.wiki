@@ -1,5 +1,9 @@
-- Check the log: in many cases you'll find more details about CodeLLDB problems in its log, which can be found in the VSCode's OUTPUT panel. Be sure to switch view to "LLDB" channel.  
-If this proves unenlightening, add `"lldb.verboseLogging": true` into user/workspace settings to enable more detailed logging, and try again.
+- Check the log: in many cases you'll find more details about CodeLLDB problems in its log, which can be found in the VSCode's OUTPUT/LLDB panel: <br>
+
+![image](https://user-images.githubusercontent.com/3203809/197416740-203b922e-a28b-4754-a708-1f2c081ef9af.png)
+
+
+- If this proves unenlightening, add `"lldb.verboseLogging": true` into user/workspace settings to enable more detailed logging, and try again.
 
 - Check whether your issue is already covered here:
   - [Debugger startup problems](Debugger-startup-problems) - if you cannot start debugging at all.
