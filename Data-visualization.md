@@ -105,7 +105,7 @@ Hit `F5`.
 
 After a few stops, you should see an image similar to this:
 
-![plotting](https://raw.githubusercontent.com/vadimcn/vscode-lldb/exp/images/plotting.png)
+![plotting](https://github.com/vadimcn/vscode-lldb/blob/master/images/plotting.png)
 
 What's going on here?  
 Let's look again at that breakpoint condition:
