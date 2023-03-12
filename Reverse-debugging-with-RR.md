@@ -1,4 +1,4 @@
-This script registers a new LLDB command ("rr") that allows sending custom commands to the `rr` backend:
+This script registers a new LLDB command ("rr") that allows sending [custom commands](https://github.com/rr-debugger/rr/wiki/Usage#checkpointing) to the `rr` backend:
 
 ```python
 import lldb
