@@ -3,7 +3,7 @@ Symptom: The debugger does not stop on breakpoints / breakpoints are grayed out.
 This usually means one of the two things:
 
 ### The debugger cannot locate debugging information for the module you are setting a breakpoint in.
-Please make sure that you are compiling with debug information emission enabled.  Most C++ compilers, as well as the Rust compiler, use the `-g` flag for this purpose.  
+Many compilers default to not emitting the debugging information and need to be explicitly instructed to do this.
 
 ### The path of the file you are setting a breakpoint in does not match path stored in module's debugging information.
 Some reasons for why this might happen (this list is not exhaustive):
@@ -28,7 +28,7 @@ Otherwise, compare outputted path prefix of the source files to their actual loc
 
 ### Hot to correct:
 #### Missing debug info
-If you've narrowed the problem to missing debug info, please make sure that your compiler (and possibly linker) are configured to emit debugging information.
+If you've narrowed the problem to missing debug info, please make sure that your compiler (and possibly linker) are configured to emit debugging information.  Most C++ compilers, as well as the Rust compiler, use the `-g` flag for this purpose.  
 
 #### Source file path mismatch
 
