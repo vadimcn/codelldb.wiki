@@ -11,7 +11,7 @@
   <img src="https://user-images.githubusercontent.com/3203809/197416740-203b922e-a28b-4754-a708-1f2c081ef9af.png" width="75%">
 </p>
 
--  If this proves unenlightening, enable `Lldb: Verbose Logging` in Settings UI (or add `"lldb.verboseLogging": true` into JSON settings file), and try again.
+-  If this proves unenlightening, enable [verbose logging](../Verbose-Log), and try again.
 
 - Try enabling [LLDB log](https://github.com/vadimcn/vscode-lldb/wiki/LLDB-Logging).
 
