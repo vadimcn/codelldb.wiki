@@ -5,5 +5,5 @@ LLDB supports both of these formats, however, being a relatively recent addition
 
 Rust users should also be aware that until version 1.55, PDB support in rustc was lacking (most notably around features related to enums). If you must use the "msvc" ABI, be sure you have a recent version of the compiler.
 
-# WSL
+## WSL
 CodeLLDB works in WSL2 instances, but not in WSL1: the latter does not implement certain syscalls that LLDB uses.
