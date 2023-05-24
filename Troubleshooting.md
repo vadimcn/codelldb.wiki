@@ -2,7 +2,7 @@
   - [Debugger startup problems](Debugger-startup-problems) - if you cannot start debugging at all.
   - [Breakpoints are not getting hit](Breakpoints-are-not-getting-hit).
   - [Debugging problems](Debugging-problems) - other problems that occur during a debugging session.
-  - [Notes on Windows support](https://github.com/vadimcn/vscode-lldb/wiki/Windows).
+  - [Notes on Windows support](Windows).
 
 - See if it's already answered in [Discussions](https://github.com/vadimcn/vscode-lldb/discussions).
 
@@ -11,8 +11,8 @@
   <img src="https://user-images.githubusercontent.com/3203809/197416740-203b922e-a28b-4754-a708-1f2c081ef9af.png" width="75%">
 </p>
 
--  If this proves unenlightening, enable [verbose logging](../Verbose-Log), and try again.
+-  If this proves unenlightening, enable [verbose logging](Verbose-Log), and try again.
 
-- Try enabling [LLDB log](https://github.com/vadimcn/vscode-lldb/wiki/LLDB-Logging).
+- Try enabling [LLDB log](LLDB-Logging).
 
-- If you think the problem lies in CodeLLDB itself, please [file a bug](https://github.com/vadimcn/vscode-lldb/wiki/Reporting-Bugs).
+- If you think the problem lies in CodeLLDB itself, please [file a bug](Reporting-Bugs).
