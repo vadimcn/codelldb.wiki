@@ -1,3 +1,11 @@
+### Debug adapter crashes when hovering mouse pointer over expressions or when typing in the Debug Console
+
+LLDB has known crashing bugs that can be triggered by evaluating certain expressions in the debuggee.
+Even if you're aware of the problematic expression, it may be difficult to avoid triggering a crash due to automatic 
+evaluation during mouse hovers and command completions in the Debug Console.
+
+To mitigate these issues, CodeLLDB provides two boolean configuration settings to disable these behaviors: **lldb.evaluateForHovers** and **lldb.commandCompletions**, respectively.
+
 ### Debugging Swift
 
 **Symptom:** When debugging Swift binaries, local variables are garbled or not shown at all.
