@@ -1,7 +1,9 @@
-- If the problem is related to core debugging functionality (e.g. erratic stepping), consider first trying to reproduce it with command-line LLDB.   If it exhibits the same behavior, the problem is likely in LLDB itself, in which case I won't be able to do much about it (other than pulling in a newer version LLDB, where the problem had been fixed).  Such cases would be better reported directly to [LLDB developers](https://github.com/llvm/llvm-project/issues).<br>
-A notable exception to this is anything related to Rust support, as it is added on top of the baseline LLDB.
-- A [verbose log](Verbose-Log) is often useful in deciphering what had happened during the debugging session.
-- If possible, try to create a "minimal example" of code that reproduces your problem.  It's always easier to diagnose problems when I can observe them live.
-- Before hitting [Submit], please ask yourself whether you'd be able to reproduce the problem given the information you are about to submit.  If not, the report likely won't be actionable without more details, so why not add them now?
+Please keep in mind that this project primarily focuses on the integration of LLDB and VSCode. If the issue you're experiencing is related to core debugging functionality (e.g., erratic stepping), it is likely a problem with the LLDB engine itself. In that case, the author of this extension may not be able to assist you, and you will have a better chance of resolving the issue by submitting it directly to the [LLVM project](https://github.com/llvm/llvm-project/issues?q=is%3Aopen+is%3Aissue+label%3Alldb). Before doing so, however, please try reproducing the issue using command-line LLDB to confirm that the problem lies with LLDB.
+
+If you still believe this is an issue with CodeLLDB:
+
+- A [verbose log](Verbose-Log) is often useful in determining what occurred during the debugging session.
+- If possible, try to create a minimal code example that reproduces the problem. It's always easier to diagnose issues when they can be observed directly.
+- Before hitting [Submit], ask yourself whether the information you've provided would be enough for someone else to reproduce the problem. If not, consider adding more details to make the report actionable.
 
 [Create a new bug report](https://github.com/vadimcn/vscode-lldb/issues/new?template=bug_report.md)
