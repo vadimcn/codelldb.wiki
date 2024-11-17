@@ -18,7 +18,7 @@ If you prefer to use CodeLLDB for debugging, you have two options:
 
    Note that this setup is less ideal due to differences in the debug information layout emitted by the Rust compiler for `enum` data types when targeting MSVC, which means enums may not be visualized correctly. However, LLDB formatters will work for standard collections like strings and vectors.
 
-For more information on Windows Rust toolchains, see the [Rustup Installation Guide for Windows](https://rust-lang.github.io/rustup/installation/windows.html).
+For more information on Rust toolchains for Windows, see the [Rustup Installation Guide for Windows](https://rust-lang.github.io/rustup/installation/windows.html).
 
 ## WSL Compatibility
 
