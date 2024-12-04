@@ -14,7 +14,7 @@ If you prefer to use CodeLLDB for debugging, you have two options:
 
 2. **Compile with the `x86_64-pc-windows-msvc` toolchain but use LLDB formatters from `x86_64-pc-windows-gnu`**: To use this option, install the `x86_64-pc-windows-gnu` toolchain via `rustup toolchain install stable-x86_64-pc-windows-gnu`.
    Then, configure CodeLLDB to load its formatters by adding the following entry to your workspace configuration:
-   `"lldb.script": { "lang.rust.toolchain": "x86_64-pc-windows-gnu" }`
+   `"lldb.script": { "lang.rust.toolchain": "stable-x86_64-pc-windows-gnu" }`
 
    Note that this setup is less ideal due to differences in the debug information layout emitted by the Rust compiler for `enum` data types when targeting MSVC, which means enums may not be visualized correctly. However, LLDB formatters will work for standard collections like strings and vectors.
 
