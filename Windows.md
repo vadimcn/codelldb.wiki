@@ -12,7 +12,7 @@ If you prefer to use CodeLLDB for debugging, you have two options:
 
 1. **Use the `x86_64-pc-windows-gnu` toolchain to compile your Rust project**: This option ensures full LLDB visualization support for Rust types.
 
-2. **Compile with the `x86_64-pc-windows-msvc` toolchain but use LLDB formatters from `x86_64-pc-windows-gnu`**: To use this option, install the `x86_64-pc-windows-gnu` toolchain via `rustup toolchain add x86_64-pc-windows-gnu`.
+2. **Compile with the `x86_64-pc-windows-msvc` toolchain but use LLDB formatters from `x86_64-pc-windows-gnu`**: To use this option, install the `x86_64-pc-windows-gnu` toolchain via `rustup toolchain install stable-x86_64-pc-windows-gnu`.
    Then, configure CodeLLDB to load its formatters by adding the following entry to your workspace configuration:
    `"lldb.script": { "lang.rust.toolchain": "x86_64-pc-windows-gnu" }`
 
