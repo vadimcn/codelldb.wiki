@@ -15,4 +15,4 @@
 
 - Try enabling [LLDB log](LLDB-Logging).
 
-- If you think the problem lies in CodeLLDB itself, please [file a bug](Reporting-Bugs).
+- If you think the problem lies in CodeLLDB itself, go ahead and file a bug, but please review the [Reporting Bugs](Reporting-Bugs) page first.
