@@ -1,3 +1,3 @@
-* [Initial Setup Instructions](Setup)
 * [Troubleshooting](Troubleshooting)
+* [Reporting Bugs][Reporting-Bugs)
 * [Data Visualization](Data-visualization)
