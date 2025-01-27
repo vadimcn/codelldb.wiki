@@ -8,7 +8,7 @@ How to capture a verbose log:
 - Copy the log text (`Ctrl+A`, `Ctrl+C`) and paste it into the bug report, ensuring it's surrounded by &lt;pre&gt; and &lt;/pre&gt; tags to preserve formatting:
 
 ```
-<pre>
+<details><summary>Verbose log</summary><pre>
 Log text
-</pre>
+</pre></details>
 ```
