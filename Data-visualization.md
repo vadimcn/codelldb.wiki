@@ -76,6 +76,7 @@ def plot_image(image, xdim, ydim, cmap='nipy_spectral_r'):
     data = np.frombuffer(data, dtype=np.int32).reshape((ydim,xdim))
     plt.imshow(data, cmap=cmap, interpolation='nearest')
     show()
+    return True
 ```
 Save it in your workspace as `debugvis.py`.
 
