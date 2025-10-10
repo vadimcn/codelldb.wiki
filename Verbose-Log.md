@@ -1,5 +1,5 @@
 How to capture a verbose log:
-- Add `"lldb.verboseLogging": true` setting to your [workspace configuration](https://github.com/vadimcn/codelldb/blob/master/MANUAL.md#workspace-settings).
+- Add `"lldb.verboseLogging": true` setting to your [`settings.json`](https://code.visualstudio.com/docs/configure/settings).
 - Reproduce the problem,
 - Switch to the VS Code **Output/LLDB** panel:
   <p align="center">
