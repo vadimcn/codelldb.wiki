@@ -1,26 +1,22 @@
 ## Debug Information Formats
 
-On Windows, there are two [ABIs](https://en.wikipedia.org/wiki/Application_binary_interface) in common use, each with a specific native debug information format: the "MSVC" ABI, used by Microsoft toolchains with the [PDB](https://llvm.org/docs/PDB/index.html) debug information format, and the "GNU" ABI, which originated from Unix toolchains like GCC and LLVM, utilizing the [DWARF](https://dwarfstd.org/) debug information format.
+On Windows, two [[ABIs](https://en.wikipedia.org/wiki/Application_binary_interface)](https://en.wikipedia.org/wiki/Application_binary_interface) are commonly used, each with its own native debug information format and corresponding Rust toolchain triple:
 
-LLDB supports both formats; however, PDB support remains inferior to DWARF and may be buggy, potentially causing debugger crashes. For this reason, using DWARF (and therefore, the GNU ABI) is recommended whenever possible.
+- MSVC ABI (`x86_64-pc-windows-msvc`): Used by Microsoft toolchains with the [PDB](https://llvm.org/docs/PDB/index.html) debug information format.
+- GNU ABI (`x86_64-pc-windows-gnu`): Originated from Unix toolchains like GCC and LLVM, using the [DWARF](https://dwarfstd.org/) debug information format.
+
+LLDB supports both formats; however, PDB support is still less complete than DWARF and may exhibit bugs, including occasional debugger crashes. For this reason, using DWARF (and therefore, the GNU ABI) is recommended whenever possible.
 
 ## Debugging Rust on Windows
 
-The default toolchain installed on Windows by Rustup is the `x86_64-pc-windows-msvc` toolchain. This toolchain does not include Rust-specific formatters for LLDB, as it is assumed that users will primarily use WinDbg or Microsoft Visual Studio's debugger for this target.
+The default toolchain installed on Windows by Rustup is the `x86_64-pc-windows-msvc` toolchain. This toolchain uses the PDB debug info format, and it is generally assumed that users will primarily use WinDbg or Microsoft Visual Studio's debugger for this target.
 
-If you prefer to use CodeLLDB for debugging, you have two options:
+Since Rust 1.85.0, this toolchain includes Rust-specific LLDB formatters, so you can debug binaries built with it using CodeLLDB, but the debugging experience remains somewhat limited because LLDB does not yet fully support decoding Rust enums. However, LLDB formatters work correctly for standard collections such as strings and vectors.
 
-1. **Use the `x86_64-pc-windows-gnu` toolchain to compile your Rust project**: This option ensures full LLDB visualization support for Rust types.
-
-2. **Compile with the `x86_64-pc-windows-msvc` toolchain but use LLDB formatters from `x86_64-pc-windows-gnu`**: To use this option, install the `x86_64-pc-windows-gnu` toolchain via `rustup toolchain install stable-x86_64-pc-windows-gnu`.
-   Then, configure CodeLLDB to load its formatters by adding the following entry to your workspace configuration:
-   `"lldb.script": { "lang.rust.toolchain": "stable-x86_64-pc-windows-gnu" }`
-
-   Note that this setup is less ideal due to differences in the debug information layout emitted by the Rust compiler for `enum` data types when targeting MSVC, which means enums may not be visualized correctly. However, LLDB formatters will work for standard collections like strings and vectors.
+For the best CodeLLDB debugging experience, use the `x86_64-pc-windows-gnu` toolchain, which produces DWARF debug information and provides complete LLDB visualization support for Rust types.
 
 For more information on Rust toolchains for Windows, see the [Rustup Installation Guide for Windows](https://rust-lang.github.io/rustup/installation/windows.html).
 
 ## WSL Compatibility
 
-CodeLLDB works in WSL2 instances but not in WSL1, as it does not implement certain syscalls required by LLDB.
-
+CodeLLDB works in WSL2 instances, but not in WSL1, which lacks certain syscalls required by LLDB.
