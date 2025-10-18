@@ -9,13 +9,13 @@ LLDB supports both formats; however, PDB support is still less complete than DWA
 
 ## Debugging Rust on Windows
 
-The default toolchain installed on Windows by Rustup is the `x86_64-pc-windows-msvc` toolchain. This toolchain uses the PDB debug info format, and it is generally assumed that users will primarily use WinDbg or Microsoft Visual Studio's debugger for this target.
+The default toolchain installed on Windows by [rustup](https://rustup.rs) is the `x86_64-pc-windows-msvc` toolchain. This toolchain uses the PDB debug info format, and it is generally assumed that users will primarily use WinDbg or Microsoft Visual Studio's debugger for this target.
 
-Since Rust 1.85.0, this toolchain includes Rust-specific LLDB formatters, so you can debug binaries built with it using CodeLLDB, but the debugging experience remains somewhat limited because LLDB does not yet fully support decoding Rust enums. However, LLDB formatters work correctly for standard collections such as strings and vectors.
+Since Rust 1.85.0, it also includes Rust-specific LLDB formatters, so you can debug binaries built with it using CodeLLDB.  The debugging experience remains somewhat limited, however, because LLDB does not yet fully support decoding Rust enums with PDB debug info.  
 
-For the best CodeLLDB debugging experience, use the `x86_64-pc-windows-gnu` toolchain, which produces DWARF debug information and provides complete LLDB visualization support for Rust types.
+Prefer the `x86_64-pc-windows-gnu` toolchain for best debugging experience.
 
-For more information on Rust toolchains for Windows, see the [Rustup Installation Guide for Windows](https://rust-lang.github.io/rustup/installation/windows.html).
+For more information on Windows toolchains, see [rustup documentation for Windows](https://rust-lang.github.io/rustup/installation/windows.html).
 
 ## WSL Compatibility
 
