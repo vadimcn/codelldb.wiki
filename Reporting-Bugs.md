@@ -2,7 +2,7 @@ Please keep in mind that this project primarily focuses on the integration of LL
 
 If you still believe this is an issue with CodeLLDB:
 
--    A [verbose log](https://github.com/vadimcn/codelldb/wiki/Reporting-Bugs/Verbose-Log) is often useful in determining what occurred during the debugging session.
+-    A [verbose log](https://github.com/vadimcn/codelldb/wiki/Verbose-Log) is often useful in determining what occurred during the debugging session.
 -    If possible, try to create a minimal code example that reproduces the problem. Diagnosing issues is always easier when they can be observed directly.
 -    Before hitting [Submit], ask yourself whether the information you've provided would be enough for someone else to reproduce the problem. If not, consider adding more details to make the report actionable.
 
